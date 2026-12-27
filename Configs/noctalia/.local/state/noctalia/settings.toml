@@ -398,9 +398,10 @@ angle_unit = "deg"
 precision = 4
 
 [plugins]
-enabled = [ "noctalia/lyrics" ]
+enabled = [ "noctalia/lyrics", "yuuto/calculator" ]
 
 [shell]
+avatar_path = "/home/atego/Documents/random shit/feh_1_of_4_-_home_atego_Docume_20261107_125119.png"
 corner_radius_scale = 0.9000000134110451
 settings_window_translucent = true
 show_location = false
@@ -436,7 +437,7 @@ disk_poll_seconds = 30
 gpu_vram_activity_threshold = 70
 
 [theme]
-builtin = "Noctalia"
+builtin = "Kanagawa"
 community_palette = "Oxocarbon"
 custom_palette = "Pywal"
 mode = "dark"
@@ -454,19 +455,19 @@ transition = [ "crt", "diamond", "disc", "fade", "golden", "honeycomb", "melt", 
     recursive = true
 
     [wallpaper.default]
-    path = "/home/atego/Pictures/wallpaper/Night_Mount_Fuji.jpg"
+    path = "/home/atego/Pictures/wallpaper/Next_Heir.jpg"
 
     [wallpaper.last]
-    path = "/home/atego/Pictures/wallpaper/Night_Mount_Fuji.jpg"
+    path = "/home/atego/Pictures/wallpaper/Next_Heir.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/atego/Pictures/wallpaper/Night_Mount_Fuji.jpg"
+    path = "/home/atego/Pictures/wallpaper/Next_Heir.jpg"
 
     [wallpaper.monitors.X11-1]
     path = "/home/atego/Pictures/wallpaper/Gray Ink.jpeg"
 
     [wallpaper.monitors.eDP-2]
-    path = "/home/atego/Pictures/wallpaper/Night_Mount_Fuji.jpg"
+    path = "/home/atego/Pictures/wallpaper/Next_Heir.jpg"
 
 [widget.bluetooth.actions]
 middle = "exec kitty bluetui"
