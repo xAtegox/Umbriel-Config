@@ -1,9 +1,13 @@
-# Umbriel + Noctalia (dwm-style Wayland setup)
+# Umbriel (dwm-style Wayland setup)
 
 Umbriel is a Wayland compositor; Noctalia is its shell (bar, launcher, OSD,
-notifications). This repo holds the Umbriel **source** and the working
-**configs** (`Configs/`) — a dwm/X11 setup recreated on Wayland with the same
-muscle memory (tags, J/K focus, H/L master, Alt monitor moves).
+notifications). This repo holds the Umbriel **source** and its working
+**configs** (`Configs/.config/umbriel/`) — a dwm/X11 setup recreated on Wayland
+with the same muscle memory (tags, J/K focus, H/L master, Alt monitor moves).
+
+Noctalia's own source and configs live separately in
+[`~/Linux_Config/noctalia`](../noctalia) (`source/` = the git checkout,
+`Configs/` = its config tree). See that folder's `README` for build/install.
 
 ## Dependencies
 
@@ -40,18 +44,20 @@ sudo meson install -C build
 # 2. Install Noctalia from your package manager.
 
 # 3. Put the configs in place (symlinks, dotfiles-style)
-ln -s "$PWD/Configs/umbriel"  ~/.config/umbriel
-ln -s "$PWD/Configs/noctalia" ~/.config/noctalia
+ln -s "$PWD/Configs/.config/umbriel" ~/.config/umbriel
+ln -s ~/Linux_Config/noctalia/Configs/.config/noctalia ~/.config/noctalia
+ln -s ~/Linux_Config/noctalia/Configs/.local/state/noctalia/settings.toml \
+      ~/.local/state/noctalia/settings.toml
 
 # 4. Start a session (log out/in, or from a tty):
 start-umbriel        # launches umbriel + noctalia
 ```
 
-Configs are hot-reloaded — editing `Configs/**` applies live. You can also
-swap configs at runtime without touching the file:
+Umbriel configs are hot-reloaded — editing `Configs/.config/umbriel/**` applies
+live. You can also swap configs at runtime without touching the file:
 
 ```sh
-umbriel msg config-replace ~/Linux_Config/umbriel-noctalia/Configs/umbriel/config.toml
+umbriel msg config-replace ~/Linux_Config/umbriel/Configs/.config/umbriel/config.toml
 umbriel config validate   # check edits
 ```
 
@@ -79,8 +85,9 @@ umbriel config validate   # check edits
   (`ewal-doom-one`); anything else → the Noctalia bar theme (with pywal ANSI).
   On X11 it still always uses pywal (`my-kitty`).
 - **Screenshots** go to `~/Screenshots`.
-- `Configs/umbriel/noctalia.toml` + `opacity.toml` are generated at runtime
-  (Noctalia theme / opacity toggle) — safe to ignore in git.
+- `Configs/.config/umbriel/noctalia.toml` + `opacity.toml` are generated at
+  runtime (Noctalia theme / opacity toggle) — safe to ignore in git. The
+  top-level `Configs/noctalia.toml` is an unused stray kept for reference.
 
 ## Keybinds (Mod = Super/Win)
 
@@ -105,5 +112,5 @@ umbriel config validate   # check edits
 | `Mod+O` · `Mod+Space` · `Mod+W` | overview · scratchpad · tabs |
 
 Media keys (volume, mic, brightness, media, mail) are routed through Noctalia
-so its OSDs show. Full list lives in `Configs/umbriel/config.toml` under
+so its OSDs show. Full list lives in `Configs/.config/umbriel/config.toml` under
 `[keybinds]`.
