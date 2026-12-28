@@ -4,13 +4,50 @@ cmake-build-*/
 
 compile_commands.json
 
+# Coverage / profiling
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+default.profraw
+perf.data*
+callgrind.out.*
+vgcore.*
+
+# C/C++ tooling caches
+.ccache/
+tags
+TAGS
+cscope.out
+
+# Debugging
+.gdb_history
+strace.out
+
 # Editor / IDE
 .vscode/
 .idea/
+*.iml
+*.code-workspace
 .cache/
 *.swp
 *.swo
 *~
+.#*
+\#*\#
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+
+# Patch / merge leftovers
+*.orig
+*.rej
 
 # OS
 .DS_Store
@@ -22,9 +59,10 @@ Thumbs.db
 result/
 result
 result-*
+
+# Repo-specific
 /TODO.md
 /pr-*.md
-/.github/workflows/scripts/__pycache__
 
 # Docs formatter dependencies
 /tools/remark/node_modules/
