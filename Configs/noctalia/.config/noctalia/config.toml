@@ -13,12 +13,30 @@
 # https://docs.noctalia.dev/noctalia/automation/hooks/
 wallpaper_changed = "$HOME/.config/scripts/images-photos-wallpapers/loadouts-wayland --apply \"$NOCTALIA_WALLPAPER_PATH\""
 
+# Keep Luciole's own built-in light/dark palette in sync with the theme mode
+# (settings.toml is live-reloaded by Luciole, so open windows switch too), and
+# republish the mode + palette for the browser extensions (helium-darkreader
+# reads it through a symlink; see ~/.config/scripts/system/noctalia-browser-theme).
+theme_mode_changed = [
+    "$HOME/.config/scripts/system/luciole-apply-mode",
+    "$HOME/.config/scripts/system/noctalia-browser-theme",
+]
+
+# Fires once the palette is resolved and terminal templates are updated, i.e.
+# whenever kitty's bar.conf has just been rewritten. Same job as above, so a
+# wallpaper change reaches the browser without waiting for a mode flip.
+colors_changed = "$HOME/.config/scripts/system/noctalia-browser-theme"
+
 # Session-start jobs (dwm-autostart equivalents):
 started = [
     "sh -c 'pgrep -x emacs >/dev/null 2>&1 || exec emacs --daemon'",
     "$HOME/.config/scripts/images-photos-wallpapers/loadouts-wayland --restore",
     "$HOME/.config/scripts/system/trackpad-toggle-wayland --restore",
     "noctalia msg templates-apply",
+    # Match Luciole's built-in palette to the restored theme mode, and make
+    # sure the browser theme file exists even before the first hook fires.
+    "$HOME/.config/scripts/system/luciole-apply-mode",
+    "$HOME/.config/scripts/system/noctalia-browser-theme",
     # Mirror desktop widgets onto every connected monitor (scaled per monitor);
     # leaves settings.toml untouched when only the base monitor is present.
     "$HOME/.config/scripts/system/noctalia-desktop-widgets-per-monitor",
