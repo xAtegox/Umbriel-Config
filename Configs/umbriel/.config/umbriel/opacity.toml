@@ -8,3 +8,6 @@ opacity = 0.80
 [[window_rule]]
 match.app_id = "^yazi$"
 opacity = 0.80
+[[window_rule]]
+match.app_id = "^helium$"
+opacity = 0.80

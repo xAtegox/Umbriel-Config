@@ -440,7 +440,7 @@ gpu_vram_activity_threshold = 70
 builtin = "Kanagawa"
 community_palette = "Oxocarbon"
 custom_palette = "Pywal"
-mode = "dark"
+mode = "light"
 source = "custom"
 wallpaper_scheme = "m3-content"
 
@@ -455,19 +455,19 @@ transition = [ "crt", "diamond", "disc", "fade", "golden", "honeycomb", "melt", 
     recursive = true
 
     [wallpaper.default]
-    path = "/home/atego/Pictures/wallpaper/Next_Heir.jpg"
+    path = "/home/atego/Pictures/wallpaper/Forest_Bridge.jpg"
 
     [wallpaper.last]
-    path = "/home/atego/Pictures/wallpaper/Next_Heir.jpg"
+    path = "/home/atego/Pictures/wallpaper/Forest_Bridge.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/atego/Pictures/wallpaper/Next_Heir.jpg"
+    path = "/home/atego/Pictures/wallpaper/Forest_Bridge.jpg"
 
     [wallpaper.monitors.X11-1]
     path = "/home/atego/Pictures/wallpaper/Gray Ink.jpeg"
 
     [wallpaper.monitors.eDP-2]
-    path = "/home/atego/Pictures/wallpaper/Next_Heir.jpg"
+    path = "/home/atego/Pictures/wallpaper/Forest_Bridge.jpg"
 
 [widget.bluetooth.actions]
 middle = "exec kitty bluetui"
