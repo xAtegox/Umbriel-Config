@@ -47,12 +47,12 @@ widget_order = [
     "desktop-widget-0000000000000004",
     "desktop-widget-0000000000000005",
     "desktop-widget-0000000000000006",
-    "desktop-widget-0000000000000001@WL-1",
-    "desktop-widget-0000000000000002@WL-1",
-    "desktop-widget-0000000000000003@WL-1",
-    "desktop-widget-0000000000000004@WL-1",
-    "desktop-widget-0000000000000005@WL-1",
-    "desktop-widget-0000000000000006@WL-1"
+    "desktop-widget-0000000000000001@HDMI-A-1",
+    "desktop-widget-0000000000000002@HDMI-A-1",
+    "desktop-widget-0000000000000003@HDMI-A-1",
+    "desktop-widget-0000000000000004@HDMI-A-1",
+    "desktop-widget-0000000000000005@HDMI-A-1",
+    "desktop-widget-0000000000000006@HDMI-A-1"
 ]
 
     [desktop_widgets.grid]
@@ -72,22 +72,6 @@ widget_order = [
     type = "label"
 
         [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
-        background_color = "surface_container"
-        opacity = 0.82
-        title = ""
-
-    [desktop_widgets.widget."desktop-widget-0000000000000001@WL-1"]
-    box_height = 221.6
-    box_width = 374.4
-    cx = 458.5
-    cy = 975.0
-    output = "WL-1"
-    placement_height = 1108.0
-    placement_width = 917.0
-    rotation = 0.0
-    type = "label"
-
-        [desktop_widgets.widget."desktop-widget-0000000000000001@WL-1".settings]
         background_color = "surface_container"
         opacity = 0.82
         title = ""
@@ -114,28 +98,6 @@ widget_order = [
         show_wave = false
         show_when_idle = true
 
-    [desktop_widgets.widget."desktop-widget-0000000000000002@WL-1"]
-    box_height = 118.2
-    box_width = 107.0
-    cx = 305.7
-    cy = 975.0
-    output = "WL-1"
-    placement_height = 1108.0
-    placement_width = 917.0
-    rotation = 1.5707999467849731
-    type = "audio_visualizer"
-
-        [desktop_widgets.widget."desktop-widget-0000000000000002@WL-1".settings]
-        background = true
-        bands = 32
-        centered = true
-        color_1 = "primary"
-        color_2 = "tertiary"
-        mirrored = true
-        reversed = false
-        show_wave = false
-        show_when_idle = true
-
     [desktop_widgets.widget.desktop-widget-0000000000000003]
     box_height = 120.0
     box_width = 496.0
@@ -144,17 +106,6 @@ widget_order = [
     output = "eDP-2"
     placement_height = 1200.0
     placement_width = 1920.0
-    rotation = 0.0
-    type = "noctalia/lyrics:desktop"
-
-    [desktop_widgets.widget."desktop-widget-0000000000000003@WL-1"]
-    box_height = 110.8
-    box_width = 236.9
-    cx = 458.5
-    cy = 1023.1
-    output = "WL-1"
-    placement_height = 1108.0
-    placement_width = 917.0
     rotation = 0.0
     type = "noctalia/lyrics:desktop"
 
@@ -170,25 +121,6 @@ widget_order = [
     type = "media_player"
 
         [desktop_widgets.widget.desktop-widget-0000000000000004.settings]
-        album_art_background = true
-        album_art_blur = 24
-        audio_visualizer = false
-        background = true
-        layout = "vertical"
-        shadow = false
-
-    [desktop_widgets.widget."desktop-widget-0000000000000004@WL-1"]
-    box_height = 206.8
-    box_width = 61.1
-    cx = 611.3
-    cy = 975.0
-    output = "WL-1"
-    placement_height = 1108.0
-    placement_width = 917.0
-    rotation = 0.0
-    type = "media_player"
-
-        [desktop_widgets.widget."desktop-widget-0000000000000004@WL-1".settings]
         album_art_background = true
         album_art_blur = 24
         audio_visualizer = false
@@ -213,23 +145,6 @@ widget_order = [
         color = "on_surface"
         shadow = false
 
-    [desktop_widgets.widget."desktop-widget-0000000000000005@WL-1"]
-    box_height = 88.6
-    box_width = 116.5
-    cx = 398.3
-    cy = 915.9
-    output = "WL-1"
-    placement_height = 1108.0
-    placement_width = 917.0
-    rotation = 0.0
-    type = "clock"
-
-        [desktop_widgets.widget."desktop-widget-0000000000000005@WL-1".settings]
-        center_text = true
-        clock_style = "digital"
-        color = "on_surface"
-        shadow = false
-
     [desktop_widgets.widget.desktop-widget-0000000000000006]
     box_height = 96.0
     box_width = 244.0
@@ -245,20 +160,106 @@ widget_order = [
         color = "secondary"
         shadow = false
 
-    [desktop_widgets.widget."desktop-widget-0000000000000006@WL-1"]
-    box_height = 88.6
-    box_width = 116.5
-    cx = 518.7
-    cy = 915.9
-    output = "WL-1"
-    placement_height = 1108.0
-    placement_width = 917.0
+    [desktop_widgets.widget."desktop-widget-0000000000000001@HDMI-A-1"]
+    box_height = 216.0
+    box_width = 705.6
+    cx = 960.0
+    cy = 950.4
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "label"
+
+        [desktop_widgets.widget."desktop-widget-0000000000000001@HDMI-A-1".settings]
+        background_color = "surface_container"
+        opacity = 0.82
+        title = ""
+
+    [desktop_widgets.widget."desktop-widget-0000000000000002@HDMI-A-1"]
+    box_height = 115.2
+    box_width = 201.6
+    cx = 672.0
+    cy = 950.4
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 1.5707999467849731
+    type = "audio_visualizer"
+
+        [desktop_widgets.widget."desktop-widget-0000000000000002@HDMI-A-1".settings]
+        background = true
+        bands = 32
+        centered = true
+        color_1 = "primary"
+        color_2 = "tertiary"
+        mirrored = true
+        reversed = false
+        show_wave = false
+        show_when_idle = true
+
+    [desktop_widgets.widget."desktop-widget-0000000000000003@HDMI-A-1"]
+    box_height = 108.0
+    box_width = 446.4
+    cx = 960.0
+    cy = 997.2
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "noctalia/lyrics:desktop"
+
+    [desktop_widgets.widget."desktop-widget-0000000000000004@HDMI-A-1"]
+    box_height = 201.6
+    box_width = 115.2
+    cx = 1248.0
+    cy = 950.4
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "media_player"
+
+        [desktop_widgets.widget."desktop-widget-0000000000000004@HDMI-A-1".settings]
+        album_art_background = true
+        album_art_blur = 24
+        audio_visualizer = false
+        background = true
+        layout = "vertical"
+        shadow = false
+
+    [desktop_widgets.widget."desktop-widget-0000000000000005@HDMI-A-1"]
+    box_height = 86.4
+    box_width = 219.6
+    cx = 846.6
+    cy = 892.8
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [desktop_widgets.widget."desktop-widget-0000000000000005@HDMI-A-1".settings]
+        center_text = true
+        clock_style = "digital"
+        color = "on_surface"
+        shadow = false
+
+    [desktop_widgets.widget."desktop-widget-0000000000000006@HDMI-A-1"]
+    box_height = 86.4
+    box_width = 219.6
+    cx = 1073.4
+    cy = 892.8
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
     rotation = 0.0
     type = "weather"
 
-        [desktop_widgets.widget."desktop-widget-0000000000000006@WL-1".settings]
+        [desktop_widgets.widget."desktop-widget-0000000000000006@HDMI-A-1".settings]
         color = "secondary"
         shadow = false
+
 
 [dock]
 active_opacity = 0.8499999810010195
@@ -292,7 +293,8 @@ widget_order = [
     "lockscreen-login-box@X11-1",
     "lockscreen-login-box@eDP-2",
     "lockscreen-login-box@HDMI-A-1",
-    "lockscreen-login-box@WL-1"
+    "lockscreen-login-box@WL-1",
+    "lockscreen-login-box@VIRT-1"
 ]
 
     [lockscreen_widgets.grid]
@@ -312,6 +314,35 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@VIRT-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 640.0
+    cy = 538.0
+    output = "VIRT-1"
+    placement_height = 720.0
+    placement_width = 1280.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@VIRT-1".settings]
         background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
@@ -489,19 +520,19 @@ transition = [ "crt", "diamond", "disc", "fade", "golden", "honeycomb", "melt", 
     recursive = true
 
     [wallpaper.default]
-    path = "/home/atego/Pictures/wallpaper/Gray Ink.jpeg"
+    path = "/home/atego/Pictures/wallpaper/Night_Mount_Fuji.jpg"
 
     [wallpaper.last]
-    path = "/home/atego/Pictures/wallpaper/Gray Ink.jpeg"
+    path = "/home/atego/Pictures/wallpaper/Night_Mount_Fuji.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/atego/Pictures/wallpaper/Gray Ink.jpeg"
+    path = "/home/atego/Pictures/wallpaper/Night_Mount_Fuji.jpg"
 
     [wallpaper.monitors.X11-1]
     path = "/home/atego/Pictures/wallpaper/Gray Ink.jpeg"
 
     [wallpaper.monitors.eDP-2]
-    path = "/home/atego/Pictures/wallpaper/Gray Ink.jpeg"
+    path = "/home/atego/Pictures/wallpaper/Night_Mount_Fuji.jpg"
 
 [widget.bluetooth.actions]
 middle = "exec kitty bluetui"

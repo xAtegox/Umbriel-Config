@@ -40,6 +40,10 @@ started = [
     # Mirror desktop widgets onto every connected monitor (scaled per monitor);
     # leaves settings.toml untouched when only the base monitor is present.
     "$HOME/.config/scripts/system/noctalia-desktop-widgets-per-monitor",
+    # ...and keep that mirror in sync when a monitor is plugged in, unplugged,
+    # or renamed after login. Detached watcher on Umbriel's `outputs` IPC events;
+    # a lock file inside it prevents duplicate instances.
+    "setsid -f $HOME/.config/scripts/system/noctalia-desktop-widgets-watch >>$HOME/.local/state/noctalia/desktop-widgets-watch.log 2>&1",
 ]
 
 # Screenshots go to ~/Screenshots (like the old dwm scripts), not ~/Pictures.
