@@ -943,8 +943,10 @@ namespace umbriel {
         requestFloatingSize(keepWidth, keepHeight);
       }
       beginResizeAnimation(keepWidth, keepHeight);
-      int floatX = keepX + 50;
-      int floatY = keepY + 50;
+      // A normal float toggle keeps the tile's own origin, so the window does not jump down and right when it leaves
+      // the layout (dwm's auto-float). A remembered origin below overrides this on a later float episode.
+      int floatX = keepX;
+      int floatY = keepY;
       bool usedPendingPosition = false;
       if (m_pendingFloatingPosition) {
         if (const auto positioned =
@@ -1061,7 +1063,7 @@ namespace umbriel {
       return;
     }
     // Dwm's resizemouse floats the window where it is and starts dragging its
-    // bottom-right corner; KeepSlot skips the float toggle's cascade offset.
+    // bottom-right corner; KeepSlot also keeps the tile's current size.
     setFloating(true, false, TilePlacement::Layout, FloatOrigin::KeepSlot);
   }
 

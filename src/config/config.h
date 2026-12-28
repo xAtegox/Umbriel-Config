@@ -227,7 +227,7 @@ namespace umbriel {
   // Fully resolved layout config. Owned by each Workspace.
   struct ResolvedLayoutConfig {
     LayoutMode mode = LayoutMode::Scrolling;
-    int gap = 8;
+    int gap = 12;
     LayoutStruts struts;
     std::vector<double> extentPresets{1.0 / 3, 0.5, 2.0 / 3};
     FullscreenExitScope newExitsFullscreen = FullscreenExitScope::None;
@@ -1277,7 +1277,7 @@ namespace umbriel {
 
     struct Layout {
       LayoutMode mode = LayoutMode::Scrolling;
-      int gap = 8;
+      int gap = 12;
       LayoutStruts struts;
       std::vector<double> extentPresets{1.0 / 3, 0.5, 2.0 / 3};
       FullscreenExitScope newExitsFullscreen = FullscreenExitScope::None;

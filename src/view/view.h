@@ -545,9 +545,10 @@ namespace umbriel {
     // places the window itself (an interactive drag drops it at its own target).
     enum class TilePlacement : uint8_t { Layout, Detached };
     // Where a newly floating window lands. `Cascade` is a normal float toggle:
-    // the remembered origin, or a step down and right from the tile. `KeepSlot`
-    // is a pointer resize taking over: it keeps the tile's origin and size so
-    // the grab starts exactly where the window sits (dwm's auto-float).
+    // the remembered origin, or the tile's own origin (dwm's auto-float keeps
+    // the window where it was). `KeepSlot` is a pointer resize taking over: it
+    // also keeps the tile's current size, so the grab starts exactly where the
+    // window sits.
     enum class FloatOrigin : uint8_t { Cascade, KeepSlot };
     void setFloating(
         bool floating, bool focus = true, TilePlacement placement = TilePlacement::Layout,

@@ -381,6 +381,7 @@ numlock_toggle = true
 # Layout Modes
 [layout]
 mode = "master"                      # "scrolling", "dwindle", "master", or "stacking".
+gap = 14                             # gap between windows, in logical pixels (0-500)
 extent_presets = [0.333, 0.5, 0.667]
 
 [layout.scrolling]

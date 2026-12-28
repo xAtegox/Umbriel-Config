@@ -151,7 +151,14 @@ the pointer instead of jumping to the other screen.
 
 # Gaps
 
-Gaps are controlled through the `layout-gaps` helper script.
+The gap between windows is configured in `config.toml`:
+
+```toml
+[layout]
+gap = 12
+```
+
+It can also be adjusted live with the `layout-gaps` helper script:
 
 | Keybind           | Action               |
 | ----------------- | -------------------- |
