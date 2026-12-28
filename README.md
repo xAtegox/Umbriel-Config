@@ -1,5 +1,4 @@
-# Umbriel — a dwm-style Wayland compositor — atego's build
-
+# Umbriel — a dwm-style Wayland compositor 
 ![my build](umbriel1.png) ![my build2](umbriel2.png)
 
 [Umbriel](https://docs.noctalia.dev/umbriel/) is a Wayland compositor.
